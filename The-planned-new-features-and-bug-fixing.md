@@ -4,9 +4,9 @@ Features
 3. Face recognition & tracking
 4. PDF reader and e-signature (MS PDF Showcase, or maybe try iText library)
 5. Chart control, Data Visualisation
-
+6. Machine Learning, 
+7. BotFramework (https://stackoverflow.com/tags/botframework/info)
 
 Enhancements:
-Globalization
-Provide a toggle button to enter/exit Full Screen Mode
-Apply MVVM pattern where it fits.  
+1. Globalization
+2. Apply MVVM pattern where it fits.  
