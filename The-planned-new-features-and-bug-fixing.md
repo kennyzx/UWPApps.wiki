@@ -1,6 +1,6 @@
 Features
 1. AppService
-2. Background Geolocation tracker.  
+2. Map, Background Geolocation tracker.  
 3. Face recognition & tracking
 4. PDF reader and e-signature (MS PDF Showcase, or maybe try iText library)
 5. Chart control, Data Visualisation
@@ -9,4 +9,5 @@ Features
 
 Enhancements:
 1. Globalization
-2. Apply MVVM pattern where it fits.  
+2. Apply MVVM pattern where it fits. 
+3. Use Search Indexer (https://msdn.microsoft.com/en-us/magazine/mt620012.aspx?f=255&MSPPError=-2147217396) 
