@@ -11,3 +11,4 @@ Enhancements:
 1. Globalization
 2. Apply MVVM pattern where it fits. 
 3. Use Search Indexer (https://msdn.microsoft.com/en-us/magazine/mt620012.aspx?f=255&MSPPError=-2147217396) 
+4. A tooth chart, coloring each tooth. 
