@@ -6,3 +6,4 @@ a. I need to deal with RelayCommands that executes an asynchronous action. There
 
 b. I failed to use _InvokeCommandAction_ in Xaml.Behaviours Framework to convert a KeyDown event to a Command. The requirement is when user types [Enter] in a TextBox,  execute a RelayCommand. The difficulty is I failed to find a way to determine the Key code is [Enter] before invoking the RelayCommand.
 
+c. Follow this link to utilise navigation service. http://www.joeljoseph.net/navigation-between-pages-using-mvvm-light-in-universal-windows-platform-uwp/
