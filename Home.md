@@ -1,6 +1,6 @@
 Welcome to the UWPBank wiki!
 
-Jun 18, 2017, Today, I try to use MvvmLight framework to replace the event handlers in the code behind, surprisingly I face many suitableness. 
+Jun 18, 2017, Today, I try to use MvvmLight framework to replace the event handlers in the code behind, surprisingly I face many subtle problems. 
 
 a. I need to deal with RelayCommands that executes an asynchronous action. There seems to be no such class like _AsyncRelayCommand_ in the MvvmLight Framework. Here is an article (https://msdn.microsoft.com/en-us/magazine/dn630647.aspx) for further reference.
 
