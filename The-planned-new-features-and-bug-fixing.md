@@ -1,22 +1,21 @@
 Features
-1. Speech Synthesis and Speech Recognition
+1. Brokered Runtime Component, use the template for Win10
 2. Map, Background Geolocation tracker.  
 3. Face recognition & tracking
 4. PDF reader and e-signature (MS PDF Showcase, or maybe try iText library)
 5. Chart control, Data Visualisation
 6. Machine Learning, 
 7. BotFramework (https://stackoverflow.com/tags/botframework/info)
-8. Brokered Runtime Component, use the template for Win10
 
 Enhancements:
 1. Globalization
 2. Apply MVVM pattern where it fits. 
-3. Use Search Indexer (https://msdn.microsoft.com/en-us/magazine/mt620012.aspx?f=255&MSPPError=-2147217396) 
-4. A tooth chart, coloring each tooth. 
-5. Publish to the Store, and also make an installer which can be downloaded from GitHub
-6. Black and Light Theme
+3. A tooth chart, colouring each tooth. 
+4. Publish to the Store, and also make an installer which can be downloaded from GitHub
+5. Black and Light Theme
 
-What are done:
+What have been done:
 1. Consume AppService
 2. Launch Desktop Process
-3. Picture Library Viewer
+3. Picture Library Viewer, Use Search Indexer (https://msdn.microsoft.com/en-us/magazine/mt620012.aspx?f=255&MSPPError=-2147217396) 
+4. Speech Synthesis and Speech Recognition
