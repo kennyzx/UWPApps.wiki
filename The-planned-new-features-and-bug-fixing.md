@@ -14,6 +14,7 @@ Enhancements:
 3. Use Search Indexer (https://msdn.microsoft.com/en-us/magazine/mt620012.aspx?f=255&MSPPError=-2147217396) 
 4. A tooth chart, coloring each tooth. 
 5. Publish to the Store, and also make an installer which can be downloaded from GitHub
+6. Black and Light Theme
 
 What are done:
 1. Consume AppService
