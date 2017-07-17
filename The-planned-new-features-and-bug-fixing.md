@@ -6,6 +6,7 @@ Features
 5. Chart control, Data Visualisation
 6. Machine Learning, 
 7. BotFramework (https://stackoverflow.com/tags/botframework/info)
+8. QRCode scanning (only available for Windows 10 Mobile)
 
 Enhancements:
 1. Globalization
