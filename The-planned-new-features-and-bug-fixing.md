@@ -14,6 +14,7 @@ Enhancements:
 3. A tooth chart, colouring each tooth. 
 4. Publish to the Store, and also make an installer which can be downloaded from GitHub
 5. Black and Light Theme
+6. Settings Pane https://docs.microsoft.com/en-us/windows/uwp/app-settings/guidelines-for-app-settings
 
 What have been done:
 1. Consume AppService
